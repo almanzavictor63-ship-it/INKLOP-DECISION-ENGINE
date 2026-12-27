@@ -1,0 +1,10 @@
+ID_Orden;Concepto_ERI;Tipo_Flujo
+1;"GMV (Ventas Brutas)";"Ingreso"
+2;"(-) Costo Creadores";"Deducción"
+3;"(-) Stripe Fees";"Deducción"
+4;"(=) Margen Bruto";"Subtotal"
+5;"(-) Gastos Ventas & Prospección";"Deducción"
+6;"(-) Gastos Tecnología & IA";"Deducción"
+7;"(=) EBITDA / Utilidad Operativa";"Subtotal"
+8;"(-) Impuesto a la Renta (29.5%)";"Deducción"
+9;"(=) UTILIDAD NETA";"Total"
